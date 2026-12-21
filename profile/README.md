@@ -1,4 +1,4 @@
-<a href="https://snowbellstore.com/films/nPpZJ-MyYLA/?utm_source=github&amp;utm_medium=profile"><img src="https://snowbellstore.com/assets/vol5.webp?v=20261221-nPpZJ-MyYLA-41143926" width="100%" alt="Snowbell and Lumi in the sunshine"></a>
+<a href="https://snowbellstore.com/films/nPpZJ-MyYLA/?utm_source=github&amp;utm_medium=profile"><img src="https://raw.githubusercontent.com/SnowbellStore/.github/main/profile/feature-wide.svg" width="100%" alt="Snowbell and Lumi in the sunshine"></a>
 
 <div align="center">
   <sub>★ &nbsp; SNOWBELL STORE &nbsp; · &nbsp; FEATURED FILM</sub>
