@@ -15,6 +15,52 @@ We create wordless, AI-animated kitten films and turn scenes from them into free
 
 Crop a still and add a title with [Thumbnail Maker](https://snowbellstore.com/tools/thumbnail/), turn a narrated clip into [editable captions](https://snowbellstore.com/tools/autocap/) or [reduce audio noise](https://snowbellstore.com/tools/denoise/). No sign-up needed. Unlimited free exports.
 
+| Open | What to expect |
+|---|---|
+| [Image Sizer](https://snowbellstore.com/tools/compress/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Compress a JPEG to a target size in KB |
+| [Photo Editor](https://snowbellstore.com/tools/photo/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Crop, rotate or adjust brightness and color |
+| [PDF Studio](https://snowbellstore.com/tools/pdf/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Merge PDFs or extract selected pages |
+| [Extract MP3](https://snowbellstore.com/tools/mp3/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Save all or part of a video as MP3 |
+| [Video Sizer](https://snowbellstore.com/tools/video/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Lower video resolution to save space |
+| [Photo Privacy](https://snowbellstore.com/tools/privacy/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Remove GPS and camera data from photos |
+| [File Converter](https://snowbellstore.com/tools/convert/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Change image formats or save audio as MP3 |
+| [Subtitle Sync](https://snowbellstore.com/tools/subtitles/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Shift subtitle timing and convert SRT or VTT |
+| [Sign PDF](https://snowbellstore.com/tools/sign/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Draw a signature and add it to a PDF |
+| [Flashcards](https://snowbellstore.com/tools/study/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Turn notes into cards and retry missed words |
+| [ID Photo](https://snowbellstore.com/tools/id-photo/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Fit ID portraits on a 4 × 6 inch print |
+| [Thumbnail](https://snowbellstore.com/tools/thumbnail/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Crop a photo and add a headline |
+| [Mind Map](https://snowbellstore.com/tools/map/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Turn a list into a branching diagram |
+| [Résumé](https://snowbellstore.com/tools/resume/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Format work experience as a PDF résumé |
+| [GIF Maker](https://snowbellstore.com/tools/gif/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Loop photos or a short clip as a GIF |
+| [Redact](https://snowbellstore.com/tools/redact/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Cover faces or text in a photo |
+| [Slides](https://snowbellstore.com/tools/slides/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Turn an outline into PowerPoint slides |
+| [QR Maker](https://snowbellstore.com/tools/qr/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Create a QR code for a link or Wi-Fi |
+| [Invoice](https://snowbellstore.com/tools/invoice/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Calculate tax and save a PDF invoice |
+| [Audio Editor](https://snowbellstore.com/tools/audio/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Trim, join and fade audio clips |
+| [Background Remover](https://snowbellstore.com/tools/cutout/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Remove a solid background as PNG |
+| [Image to Text](https://snowbellstore.com/tools/ocr/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Save printed words as text |
+| [PDF to Excel](https://snowbellstore.com/tools/excel/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Convert text tables to XLSX |
+| [Auto Captions](https://snowbellstore.com/tools/autocap/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Turn speech into SRT or VTT |
+| [Noise Reducer](https://snowbellstore.com/tools/denoise/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Reduce hiss and rumble |
+| [PDF to Word](https://snowbellstore.com/tools/word/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Save PDF text as DOCX |
+| [Watermark](https://snowbellstore.com/tools/watermark/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Stamp your name or logo on photos |
+| [Compare Files](https://snowbellstore.com/tools/compare/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Highlight edits in two documents |
+| [Silence Cutter](https://snowbellstore.com/tools/silence/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Shorten pauses in recordings |
+| [Product Studio](https://snowbellstore.com/tools/product/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Make three shop-ready photo sizes |
+
+## Eight wordless kitten shorts · December 21
+
+| Open | What to expect |
+|---|---|
+| [Don’t Sneeze, Snowbell!](https://snowbellstore.com/films/nPpZJ-MyYLA/?utm_source=github&utm_medium=profile&utm_campaign=free30) | A butterfly lands on Snowbell’s nose. With a strawberry pie within sneezing distance, Lumi has just a moment to react. |
+| [The Smallest Captain](https://snowbellstore.com/films/MtREOOha8W8/?utm_source=github&utm_medium=profile&utm_campaign=free30) | A tiny captain in a red boat heads straight for a waterfall. Snowbell and Lumi race to catch up. |
+| [The Prickliest Party](https://snowbellstore.com/films/0C2iVhbR6ZM/?utm_source=github&utm_medium=profile&utm_campaign=free30) | One balloon meets a prickly little guest. Can the kittens cheer up a hedgehog? |
+| [The Runaway Egg](https://snowbellstore.com/films/LDcAIYXwID4/?utm_source=github&utm_medium=profile&utm_campaign=free30) | An egg rolls down a dune. Catching it is only half the adventure when the ride home is a flying carpet. |
+| [Something in the Trumpet](https://snowbellstore.com/films/pK56db-GRwQ/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Snowbell tries to play a trumpet. The reason it stays silent is fast asleep inside. |
+| [A Light Small Enough to Hug](https://snowbellstore.com/films/jpnDmbM08ss/?utm_source=github&utm_medium=profile&utm_campaign=free30) | A lighthouse goes dark as a boat approaches the rocks. A firefly has a very small light to offer. |
+| [The Whale That Missed the Sea](https://snowbellstore.com/films/N3NxNHuriu4/?utm_source=github&utm_medium=profile&utm_campaign=free30) | A tiny whale floats in a bubble above Paris. Snowbell has to decide whether to pop it. |
+| [The Catch That Waved Back](https://snowbellstore.com/films/g4WsydXGdOc/?utm_source=github&utm_medium=profile&utm_campaign=free30) | Lumi spots a baseball on home plate. Something in Snowbell’s glove waves back. |
+
 ## Try a scene from our AI-animated films
 
 | Play | Create | Print |
