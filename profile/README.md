@@ -15,6 +15,10 @@ We create wordless, AI-animated kitten films and turn scenes from them into free
 
 ## [30 free browser tools](https://snowbellstore.com/?utm_source=github&utm_medium=profile&utm_campaign=daily_20261221#everyday-tools)
 
+**Open all 30 tools in your language**
+
+[English](https://snowbellstore.com/en/tools/?utm_source=github&utm_medium=profile&utm_campaign=languages10) · [한국어](https://snowbellstore.com/ko/tools/?utm_source=github&utm_medium=profile&utm_campaign=languages10) · [日本語](https://snowbellstore.com/ja/tools/?utm_source=github&utm_medium=profile&utm_campaign=languages10) · [Español](https://snowbellstore.com/es/tools/?utm_source=github&utm_medium=profile&utm_campaign=languages10) · [Português](https://snowbellstore.com/pt/tools/?utm_source=github&utm_medium=profile&utm_campaign=languages10) · [Français](https://snowbellstore.com/fr/tools/?utm_source=github&utm_medium=profile&utm_campaign=languages10) · [Deutsch](https://snowbellstore.com/de/tools/?utm_source=github&utm_medium=profile&utm_campaign=languages10) · [简体中文](https://snowbellstore.com/zh/tools/?utm_source=github&utm_medium=profile&utm_campaign=languages10) · [Русский](https://snowbellstore.com/ru/tools/?utm_source=github&utm_medium=profile&utm_campaign=languages10) · [Bahasa Indonesia](https://snowbellstore.com/id/tools/?utm_source=github&utm_medium=profile&utm_campaign=languages10)
+
 Crop a still and add a title with [Thumbnail Maker](https://snowbellstore.com/tools/thumbnail/?utm_source=github&utm_medium=profile&utm_campaign=free30&utm_content=thumbnail#bench), turn a narrated clip into [editable captions](https://snowbellstore.com/tools/autocap/?utm_source=github&utm_medium=profile&utm_campaign=free30&utm_content=autocap#bench) or [reduce audio noise](https://snowbellstore.com/tools/denoise/?utm_source=github&utm_medium=profile&utm_campaign=free30&utm_content=denoise#bench). No sign-up needed. Unlimited free exports.
 
 **Working with a PDF?** Try selecting a word. For a scan, start with Image to Text. For selectable text, use PDF to Word for paragraphs or PDF to Excel for tables. Merge pages before signing.
