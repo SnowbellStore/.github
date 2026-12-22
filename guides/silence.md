@@ -26,3 +26,11 @@ Listen around each edit for lost word endings and generate captions after trimmi
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/silence/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=silence-id#bench) | Coba 0,5 detik dan -40 dB untuk rekaman hingga 10 menit. Cek suara pelan di WAV mono. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Try three sentences separated by long pauses. Check that the final syllable of each line survives.
+
+[All projects](workshop/README.md) · [Sound and music](workshop/audio/README.md)
+
+**Next project** · [MP3 to WAV – Free Audio Converter](workshop/audio/wav.md)

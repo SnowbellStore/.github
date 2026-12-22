@@ -1,5 +1,9 @@
 # A first visit to Snowbell Store
 
+**[Find your next project in the Snowbell workshop](workshop/README.md)**
+
+Start with a kitten film. Use its setting as the theme for a postcard, then try one round of a matching game with a friend.
+
 [Make a three-page PDF or play a 6×6 Minesweeper puzzle](languages/README.md)
 
 [한국어](languages/ko.md) · [日本語](languages/ja.md) · [中文](languages/zh.md) · [Español](languages/es.md) · [Português](languages/pt.md) · [Français](languages/fr.md) · [Deutsch](languages/de.md) · [Bahasa Indonesia](languages/id.md) · [Русский](languages/ru.md)

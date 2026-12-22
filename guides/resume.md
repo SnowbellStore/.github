@@ -26,3 +26,11 @@ Check page two for a stranded line and verify your contact details.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/resume/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=resume-id#bench) | Mulai dengan posisi terbaru. Tulis satu hasil per baris dan periksa kontak di PDF. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Use a fictional profile with two positions. Check that each date sits next to the correct role in the PDF.
+
+[All projects](workshop/README.md) · [Documents and printing](workshop/docs/README.md)
+
+**Next project** · [PowerPoint Maker – Turn Text into Slides – Free Online](slides.md)

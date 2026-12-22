@@ -26,3 +26,11 @@ Compare at equal volume. Back off if consonants sound metallic.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/denoise/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=denoise-id#bench) | Untuk rekaman hingga 10 menit, mulai dari 30%. Dengarkan WAV mono sebelum menaikkan. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Use a voice sample with a steady fan. Check that soft consonants survive the reduction.
+
+[All projects](workshop/README.md) · [Sound and music](workshop/audio/README.md)
+
+**Next project** · [Audio Silence Remover – Trim Long Pauses – Free Online](silence.md)

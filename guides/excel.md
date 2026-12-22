@@ -26,3 +26,11 @@ Check the first and last prices and sum a small column to catch numbers imported
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/excel/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=excel-id#bench) | Gunakan teks PDF yang bisa dipilih. Kurangi jarak jika kolom menyatu. Tiap halaman menjadi satu lembar. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Start with a table containing two quantities and two prices. Compare the column boundaries and totals in Excel.
+
+[All projects](workshop/README.md) · [PDF projects](workshop/pdf/README.md)
+
+**Next project** · [PDF to Word – Convert PDF Text to DOCX – Free Online](word.md)

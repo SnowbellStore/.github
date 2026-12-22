@@ -26,3 +26,11 @@ Compare names, dates and digits against the original, especially O and 0.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/ocr/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=ocr-id#bench) | Gunakan foto tegak teks cetak Inggris atau Korea. Cek nama dan angka sebelum menyimpan TXT. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Try a printed label with a zero and a capital O. Compare the recognized characters to the original.
+
+[All projects](workshop/README.md) · [Documents and printing](workshop/docs/README.md)
+
+**Next project** · [Compare PDF or TXT Files and Highlight Changes – Free Online](compare.md)

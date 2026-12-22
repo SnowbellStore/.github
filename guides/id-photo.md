@@ -26,3 +26,11 @@ Measure one print with a ruler and check the issuing office’s current photo ru
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/id-photo/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=id-photo-id#bench) | Untuk foto 35 × 45 mm, cetak PDF 4 × 6 inci sesuai ukuran asli. Cek ukuran yang diminta. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Print a practice sheet at actual size. Measure one frame with a ruler before using any real photo.
+
+[All projects](workshop/README.md) · [Visual design](workshop/design/README.md)
+
+**Next project** · [Video Thumbnail Maker with Text – Free Online](thumbnail.md)

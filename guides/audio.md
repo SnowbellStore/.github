@@ -26,3 +26,11 @@ Listen across the join with headphones for clicks or a clipped breath.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/audio/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=audio-id#bench) | Gabungkan sesuai urutan berkas. Gunakan pudar 1 detik untuk memperhalus awal dan akhir WAV. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Cut a false start from one take and join it to another. Listen for a click at the seam.
+
+[All projects](workshop/README.md) · [Sound and music](workshop/audio/README.md)
+
+**Next project** · [Audio Noise Remover – Reduce Hiss and Rumble – Free Online](denoise.md)

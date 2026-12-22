@@ -26,3 +26,11 @@ Listen to the first and last syllables before sending it to the cast.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/mp3/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=mp3-id#bench) | Untuk MP3 berdurasi 15 detik, isi awal 10 dan akhir 25. Gunakan berkas atau tautan langsung. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Extract a spoken sentence followed by a clap. Compare the start and end of the MP3 with the video.
+
+[All projects](workshop/README.md) · [Sound and music](workshop/audio/README.md)
+
+**Next project** · [Audio Editor – Trim, Merge and Fade Audio – Free Online](audio.md)

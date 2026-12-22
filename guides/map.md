@@ -26,3 +26,11 @@ Look for an activity without a transport plan before sharing the map.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/map/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=map-id#bench) | Satu jalur tiap baris, pisahkan tingkat dengan /. Geser label lalu simpan PNG. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Enter Garden/Plants/Rose and Garden/Plants/Mint on separate lines. Look for the shared branch.
+
+[All projects](workshop/README.md) · [Everyday calculations and study](workshop/study/README.md)
+
+**Next project** · [Quick calculator](workshop/study/calc.md)

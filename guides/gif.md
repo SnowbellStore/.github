@@ -26,3 +26,11 @@ Watch the join between the last and first frames. Drop a duplicate frame if the 
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/gif/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=gif-id#bench) | Pilih foto berurutan atau video hingga 6 detik. Pada 200 ms, ada 5 bingkai per detik. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Select a waving hand. Match the hand position at both ends to hide the join in the animation.
+
+[All projects](workshop/README.md) · [Video and subtitles](workshop/video/README.md)
+
+**Next project** · [Auto Subtitle Generator for Video and Audio – Free Online](autocap.md)

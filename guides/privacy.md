@@ -26,3 +26,11 @@ Inspect the copy for GPS fields. Check the picture itself for street signs and a
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/privacy/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=privacy-id#bench) | Hapus GPS dan EXIF sebelum berbagi. Tutupi wajah dan alamat yang terlihat secara terpisah. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Try a disposable camera photo, then inspect the exported copy for location fields. Check visible street signs separately.
+
+[All projects](workshop/README.md) · [Photo editing](workshop/photo/README.md)
+
+**Next project** · [WebP to JPG – Free Image and Media Converter](convert.md)

@@ -26,3 +26,11 @@ Check page order and remove blank backs before signing.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/pdf/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=pdf-id#bench) | Isi 3,1,2 untuk mendahulukan halaman 3. Kosongkan untuk menggabungkan semua halaman. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Make a packet from a one-page cover and a two-page report. Confirm three pages and a single cover.
+
+[All projects](workshop/README.md) · [PDF projects](workshop/pdf/README.md)
+
+**Next project** · [Sign a PDF Online with a Drawn Signature – Free Online](sign.md)

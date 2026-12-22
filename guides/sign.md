@@ -26,3 +26,11 @@ Reopen the saved page and check the date remains visible. Confirm the recipient 
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/sign/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=sign-id#bench) | Gambar tanda tangan dan pilih halaman PDF. Tanpa PDF, hasilnya PNG transparan. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Practice with a blank sample and invented initials. Check the exact page and position after reopening.
+
+[All projects](workshop/README.md) · [PDF projects](workshop/pdf/README.md)
+
+**Next project** · [PDF to Excel – Extract Tables to XLSX – Free Online](excel.md)

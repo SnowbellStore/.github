@@ -26,3 +26,11 @@ View it on both dark and light backgrounds to catch halos and missing details.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/cutout/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=cutout-id#bench) | Pilih sudut yang hanya berisi latar. Kurangi toleransi jika objek ikut transparan. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Choose a toy against a plain wall. Inspect the gaps between its legs on a contrasting background.
+
+[All projects](workshop/README.md) · [Photo editing](workshop/photo/README.md)
+
+**Next project** · [Batch Watermark Photos with Text or a Logo – Free Online](watermark.md)

@@ -26,3 +26,11 @@ Compare paragraph order across columns. For a scanned page, recognize the image 
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/word/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=word-id#bench) | Buat DOCX dari teks PDF tanpa gambar dan tata letak rumit. Hasil pindai perlu OCR dahulu. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Try a PDF with two short paragraphs. Edit one line in the DOCX and check where the second paragraph begins.
+
+[All projects](workshop/README.md) · [PDF projects](workshop/pdf/README.md)
+
+**Next project** · [JPG to PDF – Combine Images into One PDF](workshop/pdf/jpgpdf.md)

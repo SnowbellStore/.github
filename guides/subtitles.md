@@ -26,3 +26,11 @@ Compare the first and last lines. If the delay grows, a single shift cannot fix 
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/subtitles/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=subtitles-id#bench) | Jika takarir 2 detik terlalu awal, isi 2. Jika terlambat, isi -2. Simpan SRT atau VTT. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Shift a late caption earlier. Check one line near the start and another near the end for drift.
+
+[All projects](workshop/README.md) · [Video and subtitles](workshop/video/README.md)
+
+**Next project** · [GIF Maker – Turn Photos or Video into a GIF](gif.md)

@@ -26,3 +26,11 @@ Check the surrounding sentence. A moved paragraph can look like a deletion and a
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/compare/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=compare-id#bench) | Pilih versi asli dan revisi TXT atau PDF teks. Lihat penambahan dan penghapusan di laporan HTML. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Make two copies of a note and change Tuesday to Friday. Find the changed line in the comparison.
+
+[All projects](workshop/README.md) · [Documents and printing](workshop/docs/README.md)
+
+**Next project** · [Word to PDF – Convert DOCX Text Online](workshop/docs/docpdf.md)

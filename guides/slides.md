@@ -26,3 +26,11 @@ Open the PowerPoint file in slideshow mode and check long lines on the smallest 
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/slides/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=slides-id#bench) | Baris pertama adalah judul. Pisahkan slide PPTX dengan baris kosong. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Draft an outline called First garden with sections for seeds, water and light. Check each slide title.
+
+[All projects](workshop/README.md) · [Documents and printing](workshop/docs/README.md)
+
+**Next project** · [PDF Invoice and Quote Generator – Free Online](invoice.md)

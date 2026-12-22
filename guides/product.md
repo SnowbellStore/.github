@@ -26,3 +26,11 @@ Compare each crop for cut-off handles, labels and fine edges before posting.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/product/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=product-id#bench) | Pilih latar dan margin PNG transparan. ZIP berisi JPEG persegi, potret, dan lanskap. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Try one transparent cutout. Compare the three results at the base of the object where the shadow falls.
+
+[All projects](workshop/README.md) · [Visual design](workshop/design/README.md)
+
+**Next project** · [Photo collage](workshop/design/collage.md)

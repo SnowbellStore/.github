@@ -26,3 +26,11 @@ Check that the subtotal is 95 before taxes or discounts and confirm the recipien
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/invoice/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=invoice-id#bench) | Satu item per baris. Desain,2,50 berarti dua unit seharga 50 sebelum pajak. Gunakan titik desimal. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Use three items at 4 each and no tax. Verify a subtotal of 12 on the practice invoice.
+
+[All projects](workshop/README.md) · [Documents and printing](workshop/docs/README.md)
+
+**Next project** · [Image to Text OCR – English and Korean – Free Online](ocr.md)

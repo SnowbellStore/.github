@@ -26,3 +26,11 @@ Check accents and commas on both sides of each card. Retry the words you missed.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/study/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=study-id#bench) | Pisahkan soal dan jawaban dengan koma. Ekspor kartu yang salah untuk diulang besok. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Make two cards for capitals you often confuse. Guess both before revealing either answer.
+
+[All projects](workshop/README.md) · [Everyday calculations and study](workshop/study/README.md)
+
+**Next project** · [Mind Map Maker – Turn an Outline into a Map – Free Online](map.md)

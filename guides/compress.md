@@ -26,3 +26,11 @@ Check the saved file size and zoom in on lettering. Crop unused borders before c
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/compress/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=compress-id#bench) | Untuk batas unggahan 200 KB, isi 200 lalu periksa tulisan kecil pada pratinjau JPG. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Start with a group photo for a form capped at 150 KB. Try 145 KB, then inspect the smallest face at actual size.
+
+[All projects](workshop/README.md) · [Photo editing](workshop/photo/README.md)
+
+**Next project** · [Photo Editor – Crop, Rotate and Adjust Colors – Free Online](photo.md)

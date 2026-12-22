@@ -26,3 +26,11 @@ Pause on the smallest subtitle. If it blurs, go up one resolution and check file
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/video/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=video-id#bench) | Coba 720 px dan 900 kbps. Biarkan tab ini terlihat hingga perekaman selesai. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Make two copies of a short pan at different widths. Compare lettering on a street sign during motion.
+
+[All projects](workshop/README.md) · [Video and subtitles](workshop/video/README.md)
+
+**Next project** · [Subtitle Sync – Shift SRT and VTT Timing – Free Online](subtitles.md)

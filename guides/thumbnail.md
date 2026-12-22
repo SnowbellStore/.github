@@ -26,3 +26,11 @@ Shrink the preview to the width of your thumb. Move words away from the lower ri
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/thumbnail/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=thumbnail-id#bench) | Pilih 1280×720 untuk lanskap atau 1080×1920 untuk potret. Tambahkan judul singkat. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Make a landscape thumbnail with a three-word headline. Shrink it to phone size and try reading it.
+
+[All projects](workshop/README.md) · [Visual design](workshop/design/README.md)
+
+**Next project** · [Product Photo Maker for Online Shops – Free Online](product.md)

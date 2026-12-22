@@ -26,3 +26,11 @@ Check portrait and landscape crops for overlap with the subject.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/watermark/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=watermark-id#bench) | Tambahkan logo atau teks hingga 20 foto. Coba opasitas 50% lalu cek JPEG di ZIP. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Use one light and one dark image in the same trial. Look for a position where the mark stays legible on both.
+
+[All projects](workshop/README.md) · [Photo editing](workshop/photo/README.md)
+
+**Next project** · [Image Resizer – Resize Images by Width](workshop/photo/resize.md)

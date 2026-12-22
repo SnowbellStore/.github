@@ -26,3 +26,11 @@ Reopen the exported image and inspect the edges at full size. Do not share the e
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/redact/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=redact-id#bench) | Seret kotak untuk menutupi wajah atau alamat. Periksa tepi pada PNG. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Cover a fake order number with an opaque block. Zoom into the exported copy and check both ends of the number.
+
+[All projects](workshop/README.md) · [Photo editing](workshop/photo/README.md)
+
+**Next project** · [Background Remover for Solid Colors – Transparent PNG](cutout.md)

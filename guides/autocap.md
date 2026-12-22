@@ -26,3 +26,11 @@ Replay with sound off. Correct names and split long cues before sharing the subt
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/autocap/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=autocap-id#bench) | Pilih suara hingga 3 menit. Unduhan pertama sekitar 65 MB. Tinjau teks sebelum menyimpan SRT atau VTT. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Record two clear sentences with a pause. Check the names and the timing of the second sentence in the captions.
+
+[All projects](workshop/README.md) · [Video and subtitles](workshop/video/README.md)
+
+**Next project** · [Video Trimmer – Free Online Tool](workshop/video/trimclip.md)

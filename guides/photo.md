@@ -26,3 +26,11 @@ Check that pale pencil marks still show against white paper.
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/photo/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=photo-id#bench) | Putar hasil pindai 90°, pangkas tiap sisi 3%, lalu simpan PNG. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Straighten a tilted storefront by lining up its doorframe. Leave space around the shop sign before you crop.
+
+[All projects](workshop/README.md) · [Photo editing](workshop/photo/README.md)
+
+**Next project** · [Remove EXIF and GPS Data from Photos – Free Online](privacy.md)

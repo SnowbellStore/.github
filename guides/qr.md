@@ -26,3 +26,11 @@ Scan a print at actual size with a second phone and check that guests can open t
 | [Bahasa Indonesia](https://snowbellstore.com/id/tools/qr/?utm_source=github&utm_medium=guide&utm_campaign=languages10&utm_content=qr-id#bench) | Tempel tautan lengkap dengan https:// dan pindai PNG dengan ponsel sebelum mencetak menu. |
 
 [All 30 projects](README.md) · [Snowbell Store](https://snowbellstore.com/) · [Support Snowbell](https://buymeacoffee.com/snowbellstore)
+
+## One more project
+
+Encode a public example.org link. Preview the destination on another device before opening it.
+
+[All projects](workshop/README.md) · [Web utilities](workshop/web/README.md)
+
+**Next project** · [JSON formatter](workshop/web/jsonfmt.md)
