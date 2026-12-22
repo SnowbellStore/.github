@@ -2,7 +2,9 @@
 
 [Watch a wordless kitten film](https://snowbellstore.com/), play a puzzle or make something of your own. For a quick project, try a three-frame reaction GIF. For a longer one, edit a recording, trim pauses and then make captions.
 
-**Open all 30 tools in your language**
+**[Browse 300 free tools and 200 games and creative activities by task](library/README.md)**
+
+**Explore 30 illustrated guides in your language**
 
 [English](https://snowbellstore.com/en/tools/?utm_source=github&utm_medium=guides&utm_campaign=languages10) · [한국어](https://snowbellstore.com/ko/tools/?utm_source=github&utm_medium=guides&utm_campaign=languages10) · [日本語](https://snowbellstore.com/ja/tools/?utm_source=github&utm_medium=guides&utm_campaign=languages10) · [Español](https://snowbellstore.com/es/tools/?utm_source=github&utm_medium=guides&utm_campaign=languages10) · [Português](https://snowbellstore.com/pt/tools/?utm_source=github&utm_medium=guides&utm_campaign=languages10) · [Français](https://snowbellstore.com/fr/tools/?utm_source=github&utm_medium=guides&utm_campaign=languages10) · [Deutsch](https://snowbellstore.com/de/tools/?utm_source=github&utm_medium=guides&utm_campaign=languages10) · [简体中文](https://snowbellstore.com/zh/tools/?utm_source=github&utm_medium=guides&utm_campaign=languages10) · [Русский](https://snowbellstore.com/ru/tools/?utm_source=github&utm_medium=guides&utm_campaign=languages10) · [Bahasa Indonesia](https://snowbellstore.com/id/tools/?utm_source=github&utm_medium=guides&utm_campaign=languages10)
 
