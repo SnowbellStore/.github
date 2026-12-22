@@ -1,5 +1,9 @@
 # A first visit to Snowbell Store
 
+[Make a three-page PDF or play a 6×6 Minesweeper puzzle](languages/README.md)
+
+[한국어](languages/ko.md) · [日本語](languages/ja.md) · [中文](languages/zh.md) · [Español](languages/es.md) · [Português](languages/pt.md) · [Français](languages/fr.md) · [Deutsch](languages/de.md) · [Bahasa Indonesia](languages/id.md) · [Русский](languages/ru.md)
+
 [Watch a wordless kitten film](https://snowbellstore.com/), play a puzzle or make something of your own. For a quick project, try a three-frame reaction GIF. For a longer one, edit a recording, trim pauses and then make captions.
 
 **[Browse 300 free tools and 200 games and creative activities by task](library/README.md)**
