@@ -9,6 +9,8 @@
 
 ## Make something with Snowbell
 
+[Try 30 hands-on projects with step-by-step checks](https://github.com/SnowbellStore/.github/tree/main/guides)
+
 We create wordless, AI-animated kitten films and turn scenes from them into free browser games and printable keepsakes.
 
 ## [30 free browser tools](https://snowbellstore.com/?utm_source=github&utm_medium=profile&utm_campaign=daily_20261221#everyday-tools)
