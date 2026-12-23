@@ -12,6 +12,10 @@
 
 ## Short film club
 
+- [Как у кувшина появился носик](https://snowbellstore.com/ru/films/CVHkOEDkkDs/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-CVHkOEDkkDs.md)
+- [Луна хочет вздремнуть](https://snowbellstore.com/ru/films/H6Lcf3HSyBs/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-H6Lcf3HSyBs.md)
+- [Особая доставка манго](https://snowbellstore.com/ru/films/0HgTFc-V8uw/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-0HgTFc-V8uw.md)
+- [Тень выходит на поклон](https://snowbellstore.com/ru/films/_nuyvNbnVlE/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-_nuyvNbnVlE.md)
 - [Смелые копытца · Snowbell Store](https://snowbellstore.com/ru/films/lKjMSBCWpQw/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-lKjMSBCWpQw.md)
 - [Лапки его выдали · Snowbell Store](https://snowbellstore.com/ru/films/fkDWAae_XuU/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-fkDWAae_XuU.md)
 - [Золотая рыбка в небе · Snowbell Store](https://snowbellstore.com/ru/films/4Kt-2Zk6_8o/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-4Kt-2Zk6_8o.md)
@@ -71,7 +75,7 @@
 
 ## Film collections and studio tours
 
-- [Обзор сайта · Спасти день рождения · Snowbell Store](https://snowbellstore.com/ru/site-tours/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#v-TWukJEbadYo) · [↗](../../workshop/collection/site-tours.md)
+- [Обзор сайта · Одно фото и шесть бесплатных инструментов](https://snowbellstore.com/ru/site-tours/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#v-7l2I7m0nBrg) · [↗](../../workshop/collection/site-tours.md)
 - [Приключения · Snowbell Store](https://snowbellstore.com/ru/adventures/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/adventures.md)
 - [Уютный дом · Snowbell Store](https://snowbellstore.com/ru/cozy/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/cozy.md)
 - [Все фильмы · Snowbell Store](https://snowbellstore.com/ru/films/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/all-films.md)
@@ -85,6 +89,7 @@
 
 ## Find your way around
 
+- [Помогите снять новый фильм о Сноубелле](https://snowbellstore.com/ru/support/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/support.md)
 - [Мы в сети · Snowbell Store](https://snowbellstore.com/ru/follow/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/follow.md)
 - [Бесплатные обновления фильма | Snowbell Store](https://snowbellstore.com/ru/winter/updates/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/winter-updates.md)
 - [Пресс-центр Snowbell | Snowbell Магазин](https://snowbellstore.com/ru/winter/press/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/winter-press.md)
@@ -108,6 +113,7 @@
 
 ## Movie nights
 
+- [Кувшин, луна, манго и тень](https://snowbellstore.com/ru/premieres/GLru5A7q13U/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-GLru5A7q13U.md)
 - [Четыре маленьких приключения · Snowbell Store](https://snowbellstore.com/ru/premieres/h7v-5Eq6sMo/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-h7v-5Eq6sMo.md)
 - [Том 1 Последний поезд · Snowbell Store](https://snowbellstore.com/ru/premieres/NNvf9x2LAmA/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-NNvf9x2LAmA.md)
 - [Том 2 Лапа больше Манхэттена · Snowbell Store](https://snowbellstore.com/ru/premieres/QrApf7XD2JE/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-QrApf7XD2JE.md)

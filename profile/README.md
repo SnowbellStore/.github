@@ -9,11 +9,15 @@
 
 ## Make something with Snowbell
 
-[Try 30 hands-on projects with step-by-step checks](https://github.com/SnowbellStore/.github/tree/main/guides)
+[Find a project by task](https://github.com/SnowbellStore/.github/tree/main/guides/workshop) · [Choose your language](https://github.com/SnowbellStore/.github/tree/main/guides/workshop/languages)
 
 We create wordless, AI-animated kitten films and turn scenes from them into free browser games and printable keepsakes.
 
-## [30 free browser tools](https://snowbellstore.com/?utm_source=github&utm_medium=profile&utm_campaign=daily_20261221#everyday-tools)
+## [300 free browser tools](https://snowbellstore.com/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#everyday-tools) · [200 games and activities](https://snowbellstore.com/games/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource)
+
+**Need a smaller photo for an application?** [Compress a copy](https://snowbellstore.com/tools/compress/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#bench). Check the file size and zoom in on the smallest detail before you send it.
+
+**Have five minutes?** [Watch one flower photo become an exhibition](https://snowbellstore.com/site-tours/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#v-7l2I7m0nBrg) or [watch four wordless films](https://snowbellstore.com/premieres/GLru5A7q13U/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource).
 
 **Open all 30 tools in your language**
 

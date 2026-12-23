@@ -2,9 +2,9 @@
 
 [Workshop](../README.md)
 
-### [Site Tours · The Birthday Rescue](site-tours.md)
+### [Site Tours · One Photo, Six Free Tools](site-tours.md)
 
-Watch The Birthday Rescue once for the story. On a second pass, choose a picture task, a print task and a sound task to make a real birthday kit.
+Pick a flower photo you took. Keep the original, shrink a copy to fit your upload limit, then scan the gallery code on a second device. Can you still see the fine lines on a petal?
 
 ### [Adventures](adventures.md)
 

@@ -4,7 +4,7 @@ Pick a project, open the activity and try the exercise. For file projects, use a
 
 ## Three routes to try
 
-- **Make a birthday surprise** · [Site Tours · The Birthday Rescue](collection/site-tours.md) → [Invitation](design/invite.md) → [Ringtone maker](audio/ring.md) → [Free printable kitten cards](seasonal/cards.md)
+- **Make a birthday surprise** · [The Birthday Rescue](https://snowbellstore.com/site-tours/#v-TWukJEbadYo) → [Invitation](design/invite.md) → [Ringtone maker](audio/ring.md) → [Free printable kitten cards](seasonal/cards.md)
 - **Turn a sketch into a keepsake** · [Flower Wheel](sketch/mandala.md) → [Photo frame](photo/border.md) → [Photo greeting](design/postcardpic.md) → [JPG to PDF – Combine Images into One PDF](pdf/jpgpdf.md)
 - **Build a game night for two** · [Kitten Tic-Tac-Toe](board/xo.md) → [Pencil Squares](board/dots.md) → [Garden Race](board/raceboard.md) → [Which kitten are you?](seasonal/winter-quiz.md)
 
@@ -36,11 +36,11 @@ Pick a project, open the activity and try the exercise. For file projects, use a
 
 ## Watch, write and explore
 
-- [Short film club](film/README.md) · 56
+- [Short film club](film/README.md) · 60
 - [Film collections and studio tours](collection/README.md) · 11
-- [Find your way around](navigation/README.md) · 9
+- [Find your way around](navigation/README.md) · 10
 - [Eight winter notes](winter-card/README.md) · 8
-- [Movie nights](premiere/README.md) · 4
+- [Movie nights](premiere/README.md) · 5
 - [Cards, quizzes and wallpapers](seasonal/README.md) · 4
 - [Gifts by scene](gifts/README.md) · 4
 

@@ -12,6 +12,10 @@
 
 ## Short film club
 
+- [Penyok yang Jadi Cerat](https://snowbellstore.com/id/films/CVHkOEDkkDs/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-CVHkOEDkkDs.md)
+- [Bulan Ingin Tidur Siang](https://snowbellstore.com/id/films/H6Lcf3HSyBs/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-H6Lcf3HSyBs.md)
+- [Kiriman Istimewa Lewat Mangga](https://snowbellstore.com/id/films/0HgTFc-V8uw/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-0HgTFc-V8uw.md)
+- [Bayangan Ikut Membungkuk](https://snowbellstore.com/id/films/_nuyvNbnVlE/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-_nuyvNbnVlE.md)
 - [Si kecil pemberani · Snowbell Store](https://snowbellstore.com/id/films/lKjMSBCWpQw/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-lKjMSBCWpQw.md)
 - [Jejak yang membongkar rahasia · Snowbell Store](https://snowbellstore.com/id/films/fkDWAae_XuU/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-fkDWAae_XuU.md)
 - [Ikan mas di langit · Snowbell Store](https://snowbellstore.com/id/films/4Kt-2Zk6_8o/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-4Kt-2Zk6_8o.md)
@@ -71,7 +75,7 @@
 
 ## Film collections and studio tours
 
-- [Tur situs · Misi ulang tahun · Snowbell Store](https://snowbellstore.com/id/site-tours/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#v-TWukJEbadYo) · [↗](../../workshop/collection/site-tours.md)
+- [Tur situs · Satu foto dan enam alat gratis](https://snowbellstore.com/id/site-tours/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#v-7l2I7m0nBrg) · [↗](../../workshop/collection/site-tours.md)
 - [Petualangan · Snowbell Store](https://snowbellstore.com/id/adventures/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/adventures.md)
 - [Rumah yang nyaman · Snowbell Store](https://snowbellstore.com/id/cozy/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/cozy.md)
 - [Semua film · Snowbell Store](https://snowbellstore.com/id/films/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/all-films.md)
@@ -85,6 +89,7 @@
 
 ## Find your way around
 
+- [Dukung film Snowbell berikutnya](https://snowbellstore.com/id/support/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/support.md)
 - [Ikuti kami · Snowbell Store](https://snowbellstore.com/id/follow/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/follow.md)
 - [Update film gratis · Snowbell Store](https://snowbellstore.com/id/winter/updates/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/winter-updates.md)
 - [Ruang pers Snowbell | Snowbell Store](https://snowbellstore.com/id/winter/press/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/winter-press.md)
@@ -108,6 +113,7 @@
 
 ## Movie nights
 
+- [Kendi, Bulan, Mangga, dan Bayangan](https://snowbellstore.com/id/premieres/GLru5A7q13U/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-GLru5A7q13U.md)
 - [Empat petualangan kecil · Snowbell Store](https://snowbellstore.com/id/premieres/h7v-5Eq6sMo/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-h7v-5Eq6sMo.md)
 - [Vol. 1 Kereta Terakhir · Snowbell Store](https://snowbellstore.com/id/premieres/NNvf9x2LAmA/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-NNvf9x2LAmA.md)
 - [Vol. 2 A Paw Bigger Than Manhattan · Snowbell Store](https://snowbellstore.com/id/premieres/QrApf7XD2JE/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-QrApf7XD2JE.md)

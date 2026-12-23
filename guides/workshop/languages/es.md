@@ -12,6 +12,10 @@
 
 ## Short film club
 
+- [Una abolladura muy útil](https://snowbellstore.com/es/films/CVHkOEDkkDs/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-CVHkOEDkkDs.md)
+- [La luna quiere dormir la siesta](https://snowbellstore.com/es/films/H6Lcf3HSyBs/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-H6Lcf3HSyBs.md)
+- [Envío especial por mango](https://snowbellstore.com/es/films/0HgTFc-V8uw/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-0HgTFc-V8uw.md)
+- [Una sombra saluda al público](https://snowbellstore.com/es/films/_nuyvNbnVlE/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-_nuyvNbnVlE.md)
 - [Pezuñas valientes · Snowbell Store](https://snowbellstore.com/es/films/lKjMSBCWpQw/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-lKjMSBCWpQw.md)
 - [Sus huellas lo delataron · Snowbell Store](https://snowbellstore.com/es/films/fkDWAae_XuU/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-fkDWAae_XuU.md)
 - [Un pez en el cielo · Snowbell Store](https://snowbellstore.com/es/films/4Kt-2Zk6_8o/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-4Kt-2Zk6_8o.md)
@@ -71,7 +75,7 @@
 
 ## Film collections and studio tours
 
-- [Visita guiada · Rescate de cumpleaños · Snowbell Store](https://snowbellstore.com/es/site-tours/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#v-TWukJEbadYo) · [↗](../../workshop/collection/site-tours.md)
+- [Visita guiada · Una foto y seis herramientas gratuitas](https://snowbellstore.com/es/site-tours/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#v-7l2I7m0nBrg) · [↗](../../workshop/collection/site-tours.md)
 - [Aventuras en el desierto · Snowbell Store](https://snowbellstore.com/es/adventures/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/adventures.md)
 - [Casa acogedora en · Snowbell Store](https://snowbellstore.com/es/cozy/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/cozy.md)
 - [Todas las películas · Snowbell Store](https://snowbellstore.com/es/films/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/all-films.md)
@@ -85,6 +89,7 @@
 
 ## Find your way around
 
+- [Apoya la próxima película de Snowbell](https://snowbellstore.com/es/support/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/support.md)
 - [Síguenos · Snowbell Store](https://snowbellstore.com/es/follow/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/follow.md)
 - [Actualizaciones de películas gratis | Snowbell Store](https://snowbellstore.com/es/winter/updates/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/winter-updates.md)
 - [Sala de prensa Snowbell | Snowbell Store](https://snowbellstore.com/es/winter/press/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/winter-press.md)
@@ -108,6 +113,7 @@
 
 ## Movie nights
 
+- [La jarra, la luna, el mango y la sombra](https://snowbellstore.com/es/premieres/GLru5A7q13U/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-GLru5A7q13U.md)
 - [Cuatro pequeñas aventuras · Snowbell Store](https://snowbellstore.com/es/premieres/h7v-5Eq6sMo/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-h7v-5Eq6sMo.md)
 - [Vol. 1 El último tren · Snowbell Store](https://snowbellstore.com/es/premieres/NNvf9x2LAmA/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-NNvf9x2LAmA.md)
 - [Vol. 2 Una pata más grande que Manhattan · Snowbell Store](https://snowbellstore.com/es/premieres/QrApf7XD2JE/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-QrApf7XD2JE.md)

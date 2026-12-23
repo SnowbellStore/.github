@@ -4,7 +4,7 @@
 
 [Open this collection on Snowbell](https://snowbellstore.com/en/tools/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#audio)
 
-### [Free MP3 Converter – MP4 to MP3 Online](../../mp3.md)
+### [Online MP3 Extractor – MP4 to MP3](../../mp3.md)
 
 Extract a spoken sentence followed by a clap. Compare the start and end of the MP3 with the video.
 

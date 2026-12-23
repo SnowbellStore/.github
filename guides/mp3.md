@@ -1,10 +1,10 @@
 # Save a rehearsal as audio
 
-[Open Video to MP3 Converter – Extract Audio](https://snowbellstore.com/tools/mp3/?utm_source=github&utm_medium=guide&utm_campaign=field30&utm_content=mp3#bench)
+[Open the online MP3 extractor](https://snowbellstore.com/tools/mp3/?utm_source=github&utm_medium=guide&utm_campaign=field30&utm_content=mp3#bench)
 
 ## Try it
 
-Choose a passage from your own recording with a short lead-in. Export it as MP3.
+Choose a local copy of your own rehearsal, or paste a public HTTPS link to a recording you have permission to use. A readable page may save its first playable track immediately. If the site blocks access, use your original file. YouTube watch links are unsupported.
 
 ## Check the result
 

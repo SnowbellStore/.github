@@ -10,7 +10,7 @@ Keep your original recording. Use Audio Noise Remover on a short sample, then li
 
 | Tool | What it does |
 | --- | --- |
-| [Video to MP3 Converter](https://snowbellstore.com/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) · [Example](../mp3.md) | Extract MP3 audio from a video file. Set the start and end in seconds to save just one clip. Direct media links work when browser access is allowed. |
+| [Online MP3 Extractor](https://snowbellstore.com/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) · [Example](../mp3.md) | Use your own local file or a browser-readable HTTPS media link. The first available track may download immediately. YouTube watch URLs are unsupported. |
 | [Audio Editor](https://snowbellstore.com/tools/audio/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) · [Example](../audio.md) | Trim and join audio files online. Choose the order, set start and end times, adjust volume and add a fade at both ends. |
 | [Audio Noise Remover](https://snowbellstore.com/tools/denoise/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) · [Example](../denoise.md) | Reduce steady background hiss and low rumble in recordings up to ten minutes. Adjust noise reduction and save a mono WAV file. |
 | [Convert to WAV](https://snowbellstore.com/lab/wav/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#atlas) | Decode browser-supported audio to uncompressed 16-bit PCM. |

@@ -12,6 +12,10 @@
 
 ## Short film club
 
+- [The Dent That Made It Pour](https://snowbellstore.com/films/CVHkOEDkkDs/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-CVHkOEDkkDs.md)
+- [The Moon Wants a Nap](https://snowbellstore.com/films/H6Lcf3HSyBs/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-H6Lcf3HSyBs.md)
+- [Special Delivery by Mango](https://snowbellstore.com/films/0HgTFc-V8uw/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-0HgTFc-V8uw.md)
+- [A Shadow Takes a Bow](https://snowbellstore.com/films/_nuyvNbnVlE/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-_nuyvNbnVlE.md)
 - [The Brave One Had Tiny Hooves · Snowbell Store](https://snowbellstore.com/films/lKjMSBCWpQw/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-lKjMSBCWpQw.md)
 - [His Paws Gave Him Away · Snowbell Store](https://snowbellstore.com/films/fkDWAae_XuU/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-fkDWAae_XuU.md)
 - [A Goldfish in the Sky · Snowbell Store](https://snowbellstore.com/films/4Kt-2Zk6_8o/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/film/films-4Kt-2Zk6_8o.md)
@@ -71,7 +75,7 @@
 
 ## Film collections and studio tours
 
-- [Site Tours · The Birthday Rescue · Snowbell Store](https://snowbellstore.com/site-tours/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#v-TWukJEbadYo) · [↗](../../workshop/collection/site-tours.md)
+- [Site Tours · One Photo, Six Free Tools](https://snowbellstore.com/site-tours/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#v-7l2I7m0nBrg) · [↗](../../workshop/collection/site-tours.md)
 - [Adventures · Snowbell Store](https://snowbellstore.com/adventures/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/adventures.md)
 - [Cozy home · Snowbell Store](https://snowbellstore.com/cozy/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/cozy.md)
 - [All films · Snowbell Store](https://snowbellstore.com/films/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/collection/all-films.md)
@@ -85,6 +89,7 @@
 
 ## Find your way around
 
+- [Help make the next Snowbell film](https://snowbellstore.com/support/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/support.md)
 - [Follow us · Snowbell Store](https://snowbellstore.com/follow/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/follow.md)
 - [Free film updates | Snowbell Store](https://snowbellstore.com/winter/updates/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/winter-updates.md)
 - [Snowbell press room | Snowbell Store](https://snowbellstore.com/winter/press/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/navigation/winter-press.md)
@@ -108,6 +113,7 @@
 
 ## Movie nights
 
+- [The Pot, the Moon, the Mango and the Shadow](https://snowbellstore.com/premieres/GLru5A7q13U/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-GLru5A7q13U.md)
 - [Four Tiny Adventures · Snowbell Store](https://snowbellstore.com/premieres/h7v-5Eq6sMo/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-h7v-5Eq6sMo.md)
 - [Vol. 1 The Last Train · Snowbell Store](https://snowbellstore.com/premieres/NNvf9x2LAmA/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-NNvf9x2LAmA.md)
 - [Vol. 2 A Paw Bigger Than Manhattan · Snowbell Store](https://snowbellstore.com/premieres/QrApf7XD2JE/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource) · [↗](../../workshop/premiere/premieres-QrApf7XD2JE.md)

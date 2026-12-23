@@ -137,7 +137,7 @@ Buka kategori untuk memilih aktivitas. Nama dalam bahasa Inggris ada di sebelah 
 
 | Bahasa Indonesia | English |
 | --- | --- |
-| [Ambil MP3 dari video](https://snowbellstore.com/id/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Free MP3 Converter |
+| [Ekstrak MP3 Online – Snowbell](https://snowbellstore.com/id/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#bench) | Online MP3 Extractor |
 | [Potong dan gabung audio](https://snowbellstore.com/id/tools/audio/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Editor |
 | [Kurangi derau audio](https://snowbellstore.com/id/tools/denoise/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Noise Remover |
 | [Konversi ke WAV](https://snowbellstore.com/id/lab/wav/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#atlas) | MP3 to WAV |

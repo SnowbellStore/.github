@@ -4,6 +4,22 @@
 
 **Ad · Affiliate links.** Snowbell may earn a commission on purchases. As an Amazon Associate I earn from qualifying purchases. As a Coupang Partners affiliate, I earn a commission on qualifying purchases. Film stills show the story. Check the seller’s photos, price, availability and delivery before ordering.
 
+### [The Dent That Made It Pour](films-CVHkOEDkkDs.md)
+
+Draw the pot twice, just before and after the tail flick. Mark the path of the water. Which shape would you keep?
+
+### [The Moon Wants a Nap](films-H6Lcf3HSyBs.md)
+
+Pause when the sleeping bag leaves the line. Draw two possible landing spots. Which clue suggests the ending?
+
+### [Special Delivery by Mango](films-0HgTFc-V8uw.md)
+
+Trace the mango’s journey with your finger. Predict the return delivery and explain why it would make a good gift.
+
+### [A Shadow Takes a Bow](films-_nuyvNbnVlE.md)
+
+Try the cub’s bow in front of a lamp. Move the lamp to one side. Can you give the shadow a bigger role without changing the bow?
+
 ### [The Brave One Had Tiny Hooves](films-lKjMSBCWpQw.md)
 
 Who hesitates at the bridge? Retell the crossing from the goat’s side.

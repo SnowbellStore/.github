@@ -137,7 +137,7 @@
 
 | 中文 | English |
 | --- | --- |
-| [从视频提取 MP3](https://snowbellstore.com/zh/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Free MP3 Converter |
+| [在线提取 MP3 – Snowbell](https://snowbellstore.com/zh/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#bench) | Online MP3 Extractor |
 | [剪辑和合并音频](https://snowbellstore.com/zh/tools/audio/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Editor |
 | [音频降噪](https://snowbellstore.com/zh/tools/denoise/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Noise Remover |
 | [转换为 WAV](https://snowbellstore.com/zh/lab/wav/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#atlas) | MP3 to WAV |

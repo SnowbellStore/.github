@@ -2,6 +2,10 @@
 
 [Workshop](../README.md)
 
+### [Help make the next Snowbell film](support.md)
+
+Meet Hailey Brooks and see how you can support the next wordless film.
+
 ### [Follow us](follow.md)
 
 Choose the official destination for the kind of update you enjoy. Check the creator name before deciding whether to follow.

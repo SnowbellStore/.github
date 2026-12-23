@@ -137,7 +137,7 @@
 
 | 한국어 | English |
 | --- | --- |
-| [동영상 MP3 추출](https://snowbellstore.com/ko/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Free MP3 Converter |
+| [온라인 MP3 추출 – Snowbell](https://snowbellstore.com/ko/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#bench) | Online MP3 Extractor |
 | [오디오 편집](https://snowbellstore.com/ko/tools/audio/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Editor |
 | [잡음 줄이기](https://snowbellstore.com/ko/tools/denoise/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Noise Remover |
 | [WAV 변환](https://snowbellstore.com/ko/lab/wav/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#atlas) | MP3 to WAV |

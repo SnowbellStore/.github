@@ -137,7 +137,7 @@
 
 | Русский | English |
 | --- | --- |
-| [Извлечь MP3 из видео](https://snowbellstore.com/ru/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Free MP3 Converter |
+| [Извлечь MP3 онлайн – Snowbell](https://snowbellstore.com/ru/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#bench) | Online MP3 Extractor |
 | [Обрезать и соединить аудио](https://snowbellstore.com/ru/tools/audio/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Editor |
 | [Убрать шум из аудио](https://snowbellstore.com/ru/tools/denoise/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Noise Remover |
 | [Преобразование в WAV](https://snowbellstore.com/ru/lab/wav/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#atlas) | MP3 to WAV |

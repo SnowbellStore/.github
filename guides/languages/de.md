@@ -137,7 +137,7 @@ Klappe eine Kategorie auf. Rechts steht der englische Name.
 
 | Deutsch | English |
 | --- | --- |
-| [MP3 aus Video extrahieren](https://snowbellstore.com/de/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Free MP3 Converter |
+| [MP3 online extrahieren – Snowbell](https://snowbellstore.com/de/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#bench) | Online MP3 Extractor |
 | [Audio schneiden und verbinden](https://snowbellstore.com/de/tools/audio/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Editor |
 | [Audio entrauschen](https://snowbellstore.com/de/tools/denoise/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Noise Remover |
 | [Konvertieren Sie zu WAV](https://snowbellstore.com/de/lab/wav/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#atlas) | MP3 to WAV |

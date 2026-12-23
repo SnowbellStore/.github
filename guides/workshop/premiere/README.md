@@ -2,6 +2,10 @@
 
 [Workshop](../README.md)
 
+### [The Pot, the Moon, the Mango and the Shadow](premieres-GLru5A7q13U.md)
+
+Give each story a one-word name without naming the object. Trade lists with a friend and see which clues identify the same scene.
+
 ### [Four Tiny Adventures](premieres-h7v-5Eq6sMo.md)
 
 Compare the bridge, the cookies, the tap and the parasol. Which object changes its purpose most unexpectedly?

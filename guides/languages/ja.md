@@ -137,7 +137,7 @@
 
 | 日本語 | English |
 | --- | --- |
-| [動画からMP3を抽出](https://snowbellstore.com/ja/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Free MP3 Converter |
+| [オンラインMP3抽出 – Snowbell](https://snowbellstore.com/ja/tools/mp3/?utm_source=github&utm_medium=guides&utm_campaign=partner&utm_content=guide_resource#bench) | Online MP3 Extractor |
 | [音声のカット・結合](https://snowbellstore.com/ja/tools/audio/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Editor |
 | [音声のノイズ低減](https://snowbellstore.com/ja/tools/denoise/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#bench) | Audio Noise Remover |
 | [WAV に変換](https://snowbellstore.com/ja/lab/wav/?utm_source=github&utm_medium=guides&utm_campaign=free_tools&utm_content=guide_resource#atlas) | MP3 to WAV |
